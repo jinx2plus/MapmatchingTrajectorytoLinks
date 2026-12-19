@@ -1,4 +1,19 @@
 ﻿# A Study on the Effectiveness of Rest Areas Using Continuous Driving Time
+
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+화물차 DTG/GPS 궤적을 표준 노드·링크에 연결하는 맵매칭 파이프라인입니다. 공간 인덱스로 후보 링크를 찾고 거리·방향·연속성을 반영해 정합하며, 연속 운전 구간을 추출해 졸음쉼터 효과 분석에 활용합니다.
+
+<a id="english"></a>
+## Project Overview
+
+A map-matching pipeline that connects truck DTG/GPS trajectories to a standard node–link road network. It uses a spatial index to find candidate links, matches them using distance, heading, and continuity, and extracts continuous-driving segments for a study of rest-area effectiveness.
+
+---
+
 # 대용량 모빌리티 데이터용 맵매칭 엔진: 연속 운전시간 기반 졸음쉼터 효과성 분석
 
 이 저장소는 한국******공단 의뢰 하에 **화물차 연속 운전 데이터**를 이용해 졸음쉼터 배치의 효과를 정량적으로 분석한 연구 관련 맵매칭 코드입니다. 본 레포지토리는 대규모 GPS 궤적 데이터를 표준 노드-링크 체계에 정합하는 실무 지향적 맵매칭(Map-Matching) 파이프라인을 구현한 프로젝트입니다.
